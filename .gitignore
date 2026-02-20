@@ -1,0 +1,36 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# CrewAI
+memory/
+
+# Output files (keep directory structure)
+output/*
+!output/.gitkeep
+
+# Knowledge files (keep directory structure)
+knowledge/*
+!knowledge/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
